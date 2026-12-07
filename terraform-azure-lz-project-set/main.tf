@@ -6,7 +6,7 @@ terraform {
     }
     azapi = {
       source  = "azure/azapi"
-      version = "~> 2.13"
+      version = "~> 2.14"
     }
   }
 }
