@@ -9,7 +9,7 @@ terraform {
 
     azapi = {
       source  = "azure/azapi"
-      version = "~> 2.13"
+      version = "~> 2.14"
     }
 
     azureipam = {
@@ -19,7 +19,7 @@ terraform {
 
     fabric = {
       source  = "microsoft/fabric"
-      version = "~> 1.15"
+      version = "~> 1.16"
     }
   }
 }
