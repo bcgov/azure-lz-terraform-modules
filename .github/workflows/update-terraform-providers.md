@@ -47,7 +47,7 @@ safe-outputs:
       - "**/.terraform.lock.hcl"
 
 pre-agent-steps:
-  - uses: hashicorp/setup-terraform@v4
+  - uses: hashicorp/setup-terraform@v4.0.1
     with:
       terraform_version: "1.16.1"
       terraform_wrapper: false
