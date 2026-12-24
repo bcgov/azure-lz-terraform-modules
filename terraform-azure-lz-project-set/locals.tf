@@ -22,7 +22,6 @@ locals {
     "Microsoft.ContainerService" : [],
     "Microsoft.CostManagement" : [],
     "Microsoft.CostManagementExports" : [],
-    "Microsoft.CustomProviders" : [],
     "Microsoft.DBforMariaDB" : [],
     "Microsoft.DBforMySQL" : [],
     "Microsoft.DBforPostgreSQL" : [],
